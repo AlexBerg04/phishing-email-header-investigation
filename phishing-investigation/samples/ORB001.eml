@@ -1,0 +1,19 @@
+Received: from relay1.example (relay1.example [192.0.2.11]) by mx.orbit.test
+ with ESMTP id ORB001; Mon, 14 Dec 2026 14:01:00 +0000
+Authentication-Results: mx.orbit.test; spf=pass
+ smtp.mailfrom=dispatch.example; dkim=pass header.d=dispatch.example;
+ dmarc=fail header.from=orbit.test
+Authentication-Results: unknown.example; dmarc=pass header.from=orbit.test
+Return-Path: <bounce@dispatch.example>
+From: Orbit IT <help@orbit.test>
+Reply-To: support@check.example
+To: analyst@orbit.test
+Date: Mon, 14 Dec 2026 14:00:00 +0000
+Message-ID: <orb001@dispatch.example>
+Subject: [SIMULATION] Mailbox review
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Training fixture only. <a href=3D"https://check.example/session">https://port=
+al.orbit.test</a>

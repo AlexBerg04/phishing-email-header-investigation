@@ -1,0 +1,17 @@
+Received: from relay2.example (relay2.example [192.0.2.12]) by mx.orbit.test
+ with ESMTP id ORB002; Mon, 14 Dec 2026 14:02:00 +0000
+Authentication-Results: mx.orbit.test; spf=pass
+ smtp.mailfrom=orbit-benefits.test; dkim=pass header.d=orbit-benefits.test;
+ dmarc=pass header.from=orbit-benefits.test
+Return-Path: <bounce@orbit-benefits.test>
+From: Orbit Benefits <notice@orbit-benefits.test>
+To: analyst@orbit.test
+Date: Mon, 14 Dec 2026 14:01:00 +0000
+Message-ID: <orb002@orbit-benefits.test>
+Subject: [SIMULATION] Benefits summary
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Training fixture only. <a href=3D"https://check.example/benefits">https://por=
+tal.orbit.test</a>

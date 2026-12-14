@@ -1,0 +1,9 @@
+case,type,value
+ORB001,url,hxxps://check[.]example/session
+ORB001,destination,check[.]example
+ORB002,url,hxxps://check[.]example/benefits
+ORB002,destination,check[.]example
+ORB003,attachment_sha256,a6951e36ab7f2127851ad1688cf270c93682862d5cbc8243a38c6edf301e57be
+ORB004,url,hxxps://portal[.]orbit[.]test/status
+ORB004,destination,portal[.]orbit[.]test
+ORB005,attachment_sha256,a6951e36ab7f2127851ad1688cf270c93682862d5cbc8243a38c6edf301e57be

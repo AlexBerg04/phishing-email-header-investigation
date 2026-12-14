@@ -1,0 +1,10 @@
+utc,source,case,event,detail
+2026-12-14T14:01:00Z,gateway,ORB001,delivered,analyst@orbit.test
+2026-12-14T14:02:00Z,gateway,ORB002,delivered,analyst@orbit.test
+2026-12-14T14:03:00Z,gateway,ORB003,quarantined,pre-delivery
+2026-12-14T14:04:00Z,gateway,ORB004,delivered,analyst@orbit.test
+2026-12-14T14:05:00Z,gateway,ORB005,delivered,analyst@orbit.test
+2026-12-14T14:06:12Z,proxy,ORB002,allowed,WS07 check.example/benefits
+2026-12-14T14:07:00Z,interview,ORB002,user_report,Clicked benefits link on WS07 and entered password
+2026-12-14T14:08:15Z,identity,ORB002,sign_in_blocked,analyst@orbit.test from 198.51.100.41
+2026-12-14T14:09:00Z,change_log,ORB004,verified,CHG042 approved status digest and forwarding route

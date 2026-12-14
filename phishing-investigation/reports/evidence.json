@@ -1,0 +1,303 @@
+{
+  "ORB001": {
+    "sha256": "1b61799bb1ef199917d9f18cf29a37d28458d0f21b895d28b1e0f762b64a4e1a",
+    "headers": {
+      "From": "Orbit IT <help@orbit.test>",
+      "Reply-To": "support@check.example",
+      "Return-Path": "<bounce@dispatch.example>",
+      "To": "analyst@orbit.test",
+      "Subject": "[SIMULATION] Mailbox review",
+      "Date": "Mon, 14 Dec 2026 14:00:00 +0000",
+      "Message-ID": "<orb001@dispatch.example>"
+    },
+    "received": [
+      "from relay1.example (relay1.example [192.0.2.11]) by mx.orbit.test with ESMTP id ORB001; Mon, 14 Dec 2026 14:01:00 +0000"
+    ],
+    "from_domain": "orbit.test",
+    "authentication": {
+      "ignored_fields": 1,
+      "spf": [
+        {
+          "status": "pass",
+          "domain": "dispatch.example",
+          "exact_match": false
+        }
+      ],
+      "dkim": [
+        {
+          "status": "pass",
+          "domain": "dispatch.example",
+          "exact_match": false
+        }
+      ],
+      "dmarc": "fail",
+      "aligned_pass": false
+    },
+    "links": [
+      {
+        "target": "hxxps://check[.]example/session",
+        "host": "check.example",
+        "displayed_host": "portal.orbit.test",
+        "mismatch": true
+      }
+    ],
+    "attachments": [],
+    "flags": [
+      "Gateway reports DMARC failure",
+      "Reply-To differs from From domain",
+      "Displayed and destination hosts differ"
+    ],
+    "events": [
+      {
+        "utc": "2026-12-14T14:01:00Z",
+        "source": "gateway",
+        "case": "ORB001",
+        "event": "delivered",
+        "detail": "analyst@orbit.test"
+      }
+    ]
+  },
+  "ORB002": {
+    "sha256": "63792ef3ca6c612c8868a8e8b43ccfe552f710dfe0a227dbb2555fa42533bbde",
+    "headers": {
+      "From": "Orbit Benefits <notice@orbit-benefits.test>",
+      "Reply-To": "",
+      "Return-Path": "<bounce@orbit-benefits.test>",
+      "To": "analyst@orbit.test",
+      "Subject": "[SIMULATION] Benefits summary",
+      "Date": "Mon, 14 Dec 2026 14:01:00 +0000",
+      "Message-ID": "<orb002@orbit-benefits.test>"
+    },
+    "received": [
+      "from relay2.example (relay2.example [192.0.2.12]) by mx.orbit.test with ESMTP id ORB002; Mon, 14 Dec 2026 14:02:00 +0000"
+    ],
+    "from_domain": "orbit-benefits.test",
+    "authentication": {
+      "ignored_fields": 0,
+      "spf": [
+        {
+          "status": "pass",
+          "domain": "orbit-benefits.test",
+          "exact_match": true
+        }
+      ],
+      "dkim": [
+        {
+          "status": "pass",
+          "domain": "orbit-benefits.test",
+          "exact_match": true
+        }
+      ],
+      "dmarc": "pass",
+      "aligned_pass": true
+    },
+    "links": [
+      {
+        "target": "hxxps://check[.]example/benefits",
+        "host": "check.example",
+        "displayed_host": "portal.orbit.test",
+        "mismatch": true
+      }
+    ],
+    "attachments": [],
+    "flags": [
+      "Displayed and destination hosts differ"
+    ],
+    "events": [
+      {
+        "utc": "2026-12-14T14:02:00Z",
+        "source": "gateway",
+        "case": "ORB002",
+        "event": "delivered",
+        "detail": "analyst@orbit.test"
+      },
+      {
+        "utc": "2026-12-14T14:06:12Z",
+        "source": "proxy",
+        "case": "ORB002",
+        "event": "allowed",
+        "detail": "WS07 check.example/benefits"
+      },
+      {
+        "utc": "2026-12-14T14:07:00Z",
+        "source": "interview",
+        "case": "ORB002",
+        "event": "user_report",
+        "detail": "Clicked benefits link on WS07 and entered password"
+      },
+      {
+        "utc": "2026-12-14T14:08:15Z",
+        "source": "identity",
+        "case": "ORB002",
+        "event": "sign_in_blocked",
+        "detail": "analyst@orbit.test from 198.51.100.41"
+      }
+    ]
+  },
+  "ORB003": {
+    "sha256": "79d2c9bf810f97b8da391eb3024206c75d805e4828a954246bf4d88415fab02f",
+    "headers": {
+      "From": "Ledger <billing@ledger.test>",
+      "Reply-To": "billing@redirect.example",
+      "Return-Path": "<bounce@ledger.test>",
+      "To": "analyst@orbit.test",
+      "Subject": "[SIMULATION] Vendor invoice",
+      "Date": "Mon, 14 Dec 2026 14:02:00 +0000",
+      "Message-ID": "<orb003@ledger.test>"
+    },
+    "received": [
+      "from relay3.example (relay3.example [192.0.2.13]) by mx.orbit.test with ESMTP id ORB003; Mon, 14 Dec 2026 14:03:00 +0000"
+    ],
+    "from_domain": "ledger.test",
+    "authentication": {
+      "ignored_fields": 0,
+      "spf": [
+        {
+          "status": "pass",
+          "domain": "ledger.test",
+          "exact_match": true
+        }
+      ],
+      "dkim": [
+        {
+          "status": "pass",
+          "domain": "ledger.test",
+          "exact_match": true
+        }
+      ],
+      "dmarc": "pass",
+      "aligned_pass": true
+    },
+    "links": [],
+    "attachments": [
+      {
+        "name": "receipt.pdf.html",
+        "mime": "text/html",
+        "size": 48,
+        "sha256": "a6951e36ab7f2127851ad1688cf270c93682862d5cbc8243a38c6edf301e57be",
+        "prefix_hex": "496e65727420747261696e69"
+      }
+    ],
+    "flags": [
+      "Reply-To differs from From domain",
+      "Review attachment extension",
+      "Multiple filename suffixes"
+    ],
+    "events": [
+      {
+        "utc": "2026-12-14T14:03:00Z",
+        "source": "gateway",
+        "case": "ORB003",
+        "event": "quarantined",
+        "detail": "pre-delivery"
+      }
+    ]
+  },
+  "ORB004": {
+    "sha256": "9ebfd65f56ff6674450db3cf7544d65eb56d41cb8c922487cfad321eb0329269",
+    "headers": {
+      "From": "Orbit IT <news@orbit.test>",
+      "Reply-To": "",
+      "Return-Path": "<bounce@orbit.test>",
+      "To": "analyst@orbit.test",
+      "Subject": "[SIMULATION] Forwarded maintenance digest",
+      "Date": "Mon, 14 Dec 2026 14:03:00 +0000",
+      "Message-ID": "<orb004@orbit.test>"
+    },
+    "received": [
+      "from relay4.example (relay4.example [192.0.2.14]) by mx.orbit.test with ESMTP id ORB004; Mon, 14 Dec 2026 14:04:00 +0000",
+      "from mail.orbit.test by relay4.example with ESMTP; Mon, 14 Dec 2026 14:03:30 +0000"
+    ],
+    "from_domain": "orbit.test",
+    "authentication": {
+      "ignored_fields": 0,
+      "spf": [
+        {
+          "status": "fail",
+          "domain": "orbit.test",
+          "exact_match": true
+        }
+      ],
+      "dkim": [
+        {
+          "status": "pass",
+          "domain": "orbit.test",
+          "exact_match": true
+        }
+      ],
+      "dmarc": "pass",
+      "aligned_pass": true
+    },
+    "links": [
+      {
+        "target": "hxxps://portal[.]orbit[.]test/status",
+        "host": "portal.orbit.test",
+        "displayed_host": "",
+        "mismatch": false
+      }
+    ],
+    "attachments": [],
+    "flags": [],
+    "events": [
+      {
+        "utc": "2026-12-14T14:04:00Z",
+        "source": "gateway",
+        "case": "ORB004",
+        "event": "delivered",
+        "detail": "analyst@orbit.test"
+      },
+      {
+        "utc": "2026-12-14T14:09:00Z",
+        "source": "change_log",
+        "case": "ORB004",
+        "event": "verified",
+        "detail": "CHG042 approved status digest and forwarding route"
+      }
+    ]
+  },
+  "ORB005": {
+    "sha256": "23aa5ce0103247ec8e79bcb41920e4b44590ac3b2c2d254a7cab294cfeb40846",
+    "headers": {
+      "From": "Events <events@orbit.test>",
+      "Reply-To": "",
+      "Return-Path": "<bounce@orbit.test>",
+      "To": "analyst@orbit.test",
+      "Subject": "[SIMULATION] Meeting notes",
+      "Date": "Mon, 14 Dec 2026 14:04:00 +0000",
+      "Message-ID": "<orb005@orbit.test>"
+    },
+    "received": [
+      "from relay5.example (relay5.example [192.0.2.15]) by mx.orbit.test with ESMTP id ORB005; Mon, 14 Dec 2026 14:05:00 +0000"
+    ],
+    "from_domain": "orbit.test",
+    "authentication": {
+      "ignored_fields": 1,
+      "spf": [],
+      "dkim": [],
+      "dmarc": "unknown",
+      "aligned_pass": null
+    },
+    "links": [],
+    "attachments": [
+      {
+        "name": "agenda.txt",
+        "mime": "text/plain",
+        "size": 48,
+        "sha256": "a6951e36ab7f2127851ad1688cf270c93682862d5cbc8243a38c6edf301e57be",
+        "prefix_hex": "496e65727420747261696e69"
+      }
+    ],
+    "flags": [
+      "Missing or ambiguous gateway evidence"
+    ],
+    "events": [
+      {
+        "utc": "2026-12-14T14:05:00Z",
+        "source": "gateway",
+        "case": "ORB005",
+        "event": "delivered",
+        "detail": "analyst@orbit.test"
+      }
+    ]
+  }
+}
